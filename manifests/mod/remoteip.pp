@@ -1,4 +1,4 @@
-# @summary 
+# @summary
 #   Installs and configures `mod_remoteip`.
 #
 # @see https://httpd.apache.org/docs/current/mod/mod_remoteip.html
@@ -61,7 +61,7 @@ class apache::mod::remoteip (
   Optional[String]                                           $proxies_header            = undef,
   Boolean                                                    $proxy_protocol            = false,
   Optional[Array[Variant[Stdlib::Host,Stdlib::IP::Address]]] $proxy_protocol_exceptions = undef,
-  Optional[Array[Stdlib::Host]]                              $trusted_proxy             = undef,
+  Optional[Array[Variant[Stdlib::Host,Stdlib::IP::Address]]] $trusted_proxy             = undef,
   Optional[Array[Stdlib::Host]]                              $trusted_proxy_ips         = undef,
   Optional[Stdlib::Absolutepath]                             $trusted_proxy_list        = undef,
   Optional[String]                                           $apache_version            = undef,
